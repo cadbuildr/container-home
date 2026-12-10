@@ -60,7 +60,7 @@ The library gives reusable blocks; this project arranges them into the home.
 
 ## Built with
 
-[`cadbuildr-architecture`](https://pypi.org/project/cadbuildr-architecture/) and
-[`cadbuildr-foundation`](https://pypi.org/project/cadbuildr-foundation/).
+[`cadbuildr-architecture`](https://github.com/cadbuildr/cadbuildr-architecture) and
+[`cadbuildr-foundation`](https://github.com/cadbuildr/foundation).
 
 MIT licensed.
