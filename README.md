@@ -1,0 +1,50 @@
+# Two-storey container home
+
+A finished two-storey home from four ISO 20 ft shipping containers, built as
+parametric CADbuildr code. Two boxes sit side by side and two more are stacked
+on them, corner casting on corner casting.
+
+![The finished home](images/iso.png)
+
+[Open in CADbuildr](https://hub.cadbuildr.com/prototype?repo=cadbuildr/container-home@main) ·
+[Project on the Hub](https://hub.cadbuildr.com/projects/cadbuildr/container-home)
+
+## What's in it
+
+- **Boxes:** four ISO 668 1CC containers at their real sizes, with corner
+  castings and corrugated walls.
+- **Foundation:** concrete piers on spread footings under every ground casting.
+- **Openings:** glazed windows with sills and an entrance door, set in
+  steel-framed openings; framed passages join the two boxes on each level. The
+  library refuses to cut more than half of a wall.
+- **Fit-out:** insulation and board lining, a kitchen run, a bathroom (WC,
+  basin, shower), beds, sofas and tables at their catalogue sizes.
+- **Stair:** an external steel stair with grating treads up to the upper
+  door, with IRC risers, goings and guards, and a landing over the entrance.
+- **Roof:** a 5° monopitch in trapezoidal sheet, with flashings, a half-round
+  gutter and downpipes.
+
+![Ground-floor plan with the fit-out](images/inside.png)
+
+`inside.py` shows the ground floor with the upper boxes and roof removed.
+
+## Run it
+
+Open the project in CADbuildr Prototype and press Play, or locally:
+
+```bash
+pip install -e .
+python main.py      # the home
+python inside.py    # ground floor, roof off, to see the fit-out
+```
+
+`main.py` prints the code checks (stair, guards, roof pitch, opening sizes)
+before it shows the model. Change `OPENINGS` to move doors and windows, or
+switch off `foundation`, `fitout`, `stair` or `roof`.
+
+## Built with
+
+[`cadbuildr-architecture`](https://pypi.org/project/cadbuildr-architecture/) and
+[`cadbuildr-foundation`](https://pypi.org/project/cadbuildr-foundation/).
+
+MIT licensed.
