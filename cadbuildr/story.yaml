@@ -11,6 +11,7 @@ beats:
     caption: A sheet roof on posts and purlins, drained by a gutter and two downpipes.
   - focus: { parts: [treads, riser_kit], from: iso-back, zoom: 1.5 }
     title: The outside stair
+    caption: "A steel stair and landing reach the upper container's door from outside."
   - focus: { parts: [pier*, pads, embed_plates*], from: front, zoom: 1.3 }
     title: Foundations
     caption: The containers sit on piers and pads with embedded plates.
