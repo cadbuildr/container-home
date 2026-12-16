@@ -5,8 +5,8 @@
 # The 3D views, whole home first. Each file builds the model and calls show().
 models:
   home: { title: Home, file: views/home.py, description: "Four boxes, stair, roof and fit-out" }
-  upper-floor: { title: Both floors, roof off, file: views/upper_floor.py, description: The upper rooms and the stair landing }
-  ground-floor: { title: Ground floor, file: views/ground_floor.py, description: "Kitchen-living and bathroom-bedroom, roof off" }
+  upper_floor: { title: Both floors, roof off, file: views/upper_floor.py, description: The upper rooms and the stair landing }
+  ground_floor: { title: Ground floor, file: views/ground_floor.py, description: "Kitchen-living and bathroom-bedroom, roof off" }
 
 tables:
   bom:
