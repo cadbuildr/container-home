@@ -1,0 +1,19 @@
+# Scroll tour of the container home on the Hub and cadbuildr.io. Beats name parts, never coordinates.
+version: 1
+entry: home
+title: Container home
+beats:
+  - orbit: { turns: 0.5, from: iso }
+    title: Four 20 ft containers
+    caption: A finished two-storey home from four ISO 20 ft shipping containers, as parametric code.
+  - focus: { parts: [roof_sheet, roof_purlin*, roof_post_*, gutter, downpipe_*], from: iso, zoom: 1.2 }
+    title: A roof over the boxes
+    caption: A sheet roof on posts and purlins, drained by a gutter and two downpipes.
+  - focus: { parts: [treads, riser_kit], from: iso-back, zoom: 1.5 }
+    title: The outside stair
+  - focus: { parts: [pier*, pads, embed_plates*], from: front, zoom: 1.3 }
+    title: Foundations
+    caption: The containers sit on piers and pads with embedded plates.
+  - explode: { from: iso, distance: 1 }
+    title: Inside
+    caption: Furniture, kitchen and bathroom are modelled too.
