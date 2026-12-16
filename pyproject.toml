@@ -6,14 +6,29 @@ requires-python = ">=3.10"
 # Not on PyPI yet, so these install from the GitHub release tags.
 # Switch back to plain version pins once they are published there.
 dependencies = [
-    "cadbuildr-foundation @ git+https://github.com/cadbuildr/foundation@v0.4.1",
+    "cadbuildr-foundation>=0.4.2,<0.5",
     "cadbuildr-architecture @ git+https://github.com/cadbuildr/cadbuildr-architecture@v0.2.0",
     "cadbuildr-analysis @ git+https://github.com/cadbuildr/cadbuildr-analysis@v0.1.0",
 ]
 
 [tool.cadbuildr.dependencies]
-cadbuildr-foundation = ">=0.4.1,<0.5.0"
+cadbuildr-foundation = ">=0.4.2,<0.5.0"
 cadbuildr-architecture = ">=0.2.0"
 
 [tool.setuptools.packages.find]
 include = ["home*"]
+
+# The libraries above pin foundation to a git tag of their own; use the
+# released wheel everywhere so they resolve together (uv sync, uv pip).
+[tool.uv]
+override-dependencies = ["cadbuildr-foundation>=0.4.2,<0.5"]
+
+[tool.cadbuildr.project]
+template = "hardware-project"
+
+# .github/workflows/site.yml builds site/ with the models and pushes it to
+# gh-pages; the CADbuildr site host publishes that branch at
+# https://cadbuildr--container-home.cadbuildr.io
+[tool.cadbuildr.project.site]
+dir = "."
+branch = "gh-pages"

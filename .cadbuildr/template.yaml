@@ -1,0 +1,24 @@
+# How this project's Hub page is set up (docs: project templates).
+# The template is picked in pyproject.toml: hardware-project, which adds the
+# Requirements and BOM views (requirements/requirements.csv, bom/bom.csv).
+
+# The 3D views, whole home first. Each file builds the model and calls show().
+models:
+  home: { title: Home, file: views/home.py, description: "Four boxes, stair, roof and fit-out" }
+  upper-floor: { title: Both floors, roof off, file: views/upper_floor.py, description: The upper rooms and the stair landing }
+  ground-floor: { title: Ground floor, file: views/ground_floor.py, description: "Kitchen-living and bathroom-bedroom, roof off" }
+
+tables:
+  bom:
+    column_labels:
+      make: Make
+      standard: Standard / catalogue
+
+guidance: |
+  main.py holds the arrangement (OPENINGS, ROOMS, build()); home/ says what
+  goes in each room and where the stair stands. The blocks come from
+  cadbuildr-architecture: change the arrangement here, not the blocks.
+  build() runs the code checks (ISO 668, IBC 3115, IRC R311/R312, roof
+  pitch); tests/test_requirements.py turns them into the requirements'
+  checks, so a change that fails a check fails the tests.
+  After a design change run `python bom/make_bom.py` and commit bom/bom.csv.
