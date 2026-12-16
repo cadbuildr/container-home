@@ -1,0 +1,11 @@
+id,statement,rationale,parent,method,category
+HOM-001,"The home shall provide a two-storey dwelling with a kitchen-living room, a bathroom and two bedrooms, built from four ISO 20 ft shipping containers.",Top-level need of the project.,,demonstration,functional
+HOM-002,Each container shall keep an internal width of at least 2330 mm after lining.,ISO 668 minimum internal width for a 1CC box; main.build() checks it per box.,HOM-001,test,constraint
+HOM-003,The openings cut in any one container wall shall total no more than 50% of that wall's length.,"IBC 3115 (simplified, Florida text): beyond half a wall the corrugated side no longer carries the box as designed. main.build() checks every wall.",HOM-001,test,safety
+HOM-004,Every opening cut in a container wall shall be framed in steel hollow section with at least the cross-section area of the wall steel removed.,IBC 3115 (simplified): the frame replaces the corrugation it cuts. main.build() checks each frame.,HOM-003,test,safety
+HOM-005,The upper containers shall bear on the lower containers corner casting on corner casting.,ISO 668 S x P spacing lines up the fittings so loads go through the corner posts. stack_origin() places them.,HOM-001,inspection,interface
+HOM-006,Every ground-level corner casting shall bear on a concrete pier on a spread footing.,The corner posts carry the box loads; the piers keep the floor 300 mm above grade.,HOM-001,inspection,interface
+HOM-007,The exterior stair shall have risers of at most 196 mm and goings of at least 254 mm.,IRC R311.7. main.build() checks the stair it builds.,HOM-001,test,safety
+HOM-008,The exterior stair shall be at least 914 mm wide with guards of at least 864 mm on the flight and 914 mm on the landing.,IRC R311.7 / R312.1. main.build() checks them.,HOM-007,test,safety
+HOM-009,The roof shall have a pitch of at least 4 degrees.,Minimum for exposed-fastener trapezoidal sheeting (Falk 1000/32); the roof is 5 degrees. main.build() checks the covering.,HOM-001,test,environment
+HOM-010,The roof shall drain to a gutter and downpipes.,"A monopitch roof sheds all its water to one edge; without a gutter it runs down the facade.",HOM-009,inspection,environment
