@@ -6,9 +6,8 @@ name: Site
 # that branch at https://cadbuildr--container-home.cadbuildr.io
 # (see pyproject.toml).
 #
-# Only the ground-floor view is built for now: the headless IronStream viewer
-# times out on the full home (cadbuildr/monorepo#2272). Add views/home.py and
-# views/upper_floor.py back to the list once that is fixed.
+# --no-step: the headless STEP export hangs on these assemblies
+# (cadbuildr/monorepo#2272); drop the flag once that is fixed.
 
 on:
   push:
@@ -35,7 +34,7 @@ jobs:
           uv pip install --python .site-venv/bin/python .
           uv tool install --python 3.12 "cadbuildr-cli[mcp]==0.3.1"
           cadbuildr mcp --install-browser
-          cadbuildr artifact build views/ground_floor.py -o site/cadbuildr --python .site-venv/bin/python
+          cadbuildr artifact build views/home.py views/upper_floor.py views/ground_floor.py --no-step -o site/cadbuildr --python .site-venv/bin/python
       - name: Push the site to gh-pages
         run: |
           cp -R images site/images
