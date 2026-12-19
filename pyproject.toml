@@ -24,7 +24,7 @@ include = ["home*"]
 override-dependencies = ["cadbuildr-foundation>=0.4.2,<0.5"]
 
 [tool.cadbuildr.project]
-template = "hardware-project"
+template = "architecture"
 
 # .github/workflows/site.yml builds site/ with the models and pushes it to
 # gh-pages; the CADbuildr site host publishes that branch at
