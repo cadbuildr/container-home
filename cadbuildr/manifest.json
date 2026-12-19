@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "project": "cadbuildr/container-home",
+  "commit": "bdf3706fec7aef8941c5c0815deaa491a83db892",
+  "builtAt": "2026-12-19T08:40:15Z",
+  "foundation": "0.4.2",
+  "renderer": "d41db9e1cc78",
+  "default": "home",
+  "entries": [
+    {
+      "id": "home",
+      "title": "Home",
+      "source": "views/home.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:ed2ae6152fa4ff7f7bc85f8e556bd66bc4d8669eff294dfb1df57f76ac4d0bb8",
+      "parts": 159,
+      "triangles": 69870,
+      "artifacts": {
+        "mesh": {
+          "url": "home/mesh.json",
+          "format": "kernel-json",
+          "bytes": 3534927,
+          "sha256": "a33bebea08a825a609ff0876a2420c0932268035fceb4b1215f8df9a23ce7fff"
+        },
+        "glb": {
+          "url": "home/model.glb",
+          "bytes": 2153028,
+          "sha256": "eefb454500066d7122385783cf74715e40e9ae42020663bd97bf41181dbdbc74"
+        },
+        "dag": {
+          "url": "home/dag.json",
+          "bytes": 2116182,
+          "sha256": "98612a751619d841f50e68c3f7475d1cedafaa3fa0a20f06820f6d4699ccb422"
+        },
+        "thumbnail": {
+          "url": "home/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 64032,
+          "sha256": "ab5aab32d9b2e2ba81c185638f92db2d8794b692e8b639a3e989e3ae04181fca"
+        }
+      }
+    },
+    {
+      "id": "upper_floor",
+      "title": "Upper floor",
+      "source": "views/upper_floor.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:20e365b874d9c0c62b1ff60c7c1dc3394382f9a19fd7c6d515422e97757eb3c5",
+      "parts": 132,
+      "triangles": 54402,
+      "artifacts": {
+        "mesh": {
+          "url": "upper_floor/mesh.json",
+          "format": "kernel-json",
+          "bytes": 2922759,
+          "sha256": "07f2628ed3ea8be4b7b8f940371052e72ab5981989a2c7dfe87609714b88c151"
+        },
+        "glb": {
+          "url": "upper_floor/model.glb",
+          "bytes": 1787820,
+          "sha256": "48726f9fdbe2f7939e18c7e2bcc729007874e703fd8d2e4c2062a24268a1a300"
+        },
+        "dag": {
+          "url": "upper_floor/dag.json",
+          "bytes": 1886528,
+          "sha256": "6b9594f7937c2e5ec7c548f4679f5d8f25a78a4255912a5f8986bc929380bca8"
+        },
+        "thumbnail": {
+          "url": "upper_floor/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 52576,
+          "sha256": "1390ae180d5948b55ed700fd34b7a2a204acf93bc311e35d444d1eabb2428194"
+        }
+      }
+    },
+    {
+      "id": "ground_floor",
+      "title": "Ground floor",
+      "source": "views/ground_floor.py",
+      "params": {},
+      "kernel": "ironstream",
+      "kernelVersion": "0.1.0",
+      "meshCacheKey": "v2:d48c2056b9effe3243bdc2bf4450fbf9f70febeed6d06c231505fdb200d6a95a",
+      "parts": 79,
+      "triangles": 25896,
+      "artifacts": {
+        "mesh": {
+          "url": "ground_floor/mesh.json",
+          "format": "kernel-json",
+          "bytes": 1295600,
+          "sha256": "2eca9cbc53c959dc76bf4af81e9c43c16d364f2cf75f33599d3615ea585b4922"
+        },
+        "glb": {
+          "url": "ground_floor/model.glb",
+          "bytes": 821724,
+          "sha256": "63f014509b7b2efb17be7476a6806807a6cd2711f75c60a240453289be85e542"
+        },
+        "dag": {
+          "url": "ground_floor/dag.json",
+          "bytes": 1014329,
+          "sha256": "2638a4ca58d1ccd95745a7457c2c92bc23492dab7bbcf8edf8977c9b3dda9cfd"
+        },
+        "thumbnail": {
+          "url": "ground_floor/thumbnail.png",
+          "width": 800,
+          "height": 600,
+          "bytes": 47973,
+          "sha256": "dc13adebc99dc2d6c0bb98af035947387ed5b22b5a4cebd9db3d309781a37017"
+        }
+      }
+    }
+  ]
+}
