@@ -3,11 +3,10 @@ name = "container-home"
 version = "0.1.0"
 description = "A finished two-storey home from four ISO 20 ft shipping containers, as parametric CADbuildr code."
 requires-python = ">=3.10"
-# Not on PyPI yet, so these install from the GitHub release tags.
-# Switch back to plain version pins once they are published there.
+# cadbuildr-architecture from Hub-PyPI; analysis from its GitHub release tag.
 dependencies = [
     "cadbuildr-foundation>=0.4.2,<0.5",
-    "cadbuildr-architecture @ git+https://github.com/cadbuildr/architecture@v0.3.0",
+    "cadbuildr-architecture==0.3.0",
     "cadbuildr-analysis @ git+https://github.com/cadbuildr/cadbuildr-analysis@v0.1.0",
 ]
 
@@ -22,6 +21,16 @@ include = ["home*"]
 # released wheel everywhere so they resolve together (uv sync, uv pip).
 [tool.uv]
 override-dependencies = ["cadbuildr-foundation>=0.4.2,<0.5"]
+
+# Hub-PyPI (sign in: UV_INDEX_CADBUILDR_HUB_USERNAME=__token__,
+# UV_INDEX_CADBUILDR_HUB_PASSWORD=<Hub token>).
+[[tool.uv.index]]
+name = "cadbuildr-hub"
+url = "https://hub.cadbuildr.com/pypi/cadbuildr/simple/"
+explicit = true
+
+[tool.uv.sources]
+cadbuildr-architecture = { index = "cadbuildr-hub" }
 
 [tool.cadbuildr.project]
 template = "architecture"
