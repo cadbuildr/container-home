@@ -1,0 +1,8 @@
+sheet,title,discipline,scale,size,revision,file
+A-001,"Two-storey container home — overall 3D assembly (four ISO 668 1CC boxes, stair, monopitch roof)",Architectural,NTS,A3,A,views/home.py
+A-101,"Ground floor cutaway plan — kitchen-living and bathroom-bedroom fit-out (roof and upper floor off)",Architectural,1:50,A3,A,views/ground_floor.py
+A-102,"Upper floor cutaway plan — bedroom, living room, and stair landing (roof off)",Architectural,1:50,A3,A,views/upper_floor.py
+A-201,"South elevation — entrance door, external steel stair, landing, and 5° monopitch roof",Architectural,1:50,A3,A,images/front.png
+A-202,"Isometric exterior perspective — completed two-storey container dwelling",Architectural,NTS,A3,A,images/iso.png
+A-301,"Ground floor interior fit-out view — kitchen run, bathroom, and furnishings",Architectural,NTS,A3,A,images/inside.png
+A-302,"Ground floor plan render — container layout, openings, and passages",Architectural,1:50,A3,A,images/ground-floor.png
