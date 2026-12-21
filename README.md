@@ -46,21 +46,22 @@ before it shows the model. Change `OPENINGS` to move doors and windows,
 
 The library gives reusable blocks; this project arranges them into the home.
 
-- **From `cadbuildr-architecture`:** the ISO box with its cargo doors
-  (`build_shell`), the opening types (`ContainerOpening.door / window /
+- **From `cadbuildr-architecture`:** `ContainerCluster`, which places the
+  boxes side by side and stacked, lines them, glazes the openings, furnishes
+  them and checks them; the ISO box with its cargo doors (`build_shell`), the opening types (`ContainerOpening.door / window /
   passage`, framed in steel, at most half a wall), the casting-on-casting
   stacking rule (`stack_origin`), the lining, glazing and fit-out placement
   (`line_shell`, `fill_openings`, `furnish`), the catalogue items (kitchen
   run, WC, basin, shower, beds, sofas, tables), the piers (`pier_foundation`),
   the steel stair (`ExteriorStair`) and the monopitch roof (`mono_roof`).
-- **In this project:** `main.py` holds the arrangement (which box goes where,
-  the `OPENINGS` table, which room each box is) and `build()`, which puts it
-  together. `home/rooms.py` says what goes in each room and where;
+- **In this project:** `main.py` holds the arrangement (the `OPENINGS`
+  table, which room each box is) and `build()`, which hands them to
+  `ContainerCluster` and adds the stair and roof. `home/rooms.py` says what goes in each room and where;
   `home/stair.py` stands the stair on the south facade under the upper door.
 
 ## Built with
 
-[`cadbuildr-architecture`](https://github.com/cadbuildr/cadbuildr-architecture) and
+[`cadbuildr-architecture`](https://github.com/cadbuildr/architecture) v0.3.0 and
 [`cadbuildr-foundation`](https://github.com/cadbuildr/foundation).
 
 MIT licensed.
