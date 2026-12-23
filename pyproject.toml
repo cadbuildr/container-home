@@ -7,8 +7,8 @@ requires-python = ">=3.10"
 # Switch back to plain version pins once they are published there.
 dependencies = [
     "cadbuildr-foundation>=0.4.2,<0.5",
-    "cadbuildr-architecture @ git+https://github.com/cadbuildr/cadbuildr-architecture@v0.2.0",
-    "cadbuildr-analysis @ git+https://github.com/cadbuildr/cadbuildr-analysis@v0.1.0",
+    "cadbuildr-architecture @ git+https://github.com/cadbuildr/architecture@v0.2.0",
+    "cadbuildr-analysis @ git+https://github.com/cadbuildr/analysis@v0.1.0",
 ]
 
 [tool.cadbuildr.dependencies]
