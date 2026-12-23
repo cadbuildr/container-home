@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-storey container home</title>
+<meta name="description" content="A finished two-storey home from four ISO 20 ft shipping containers, written as parametric Python CAD code: two boxes side by side, two more stacked on them corner casting on corner casting.">
+<style>
+  :root { color-scheme: light dark; --text: #1a1a1a; --soft: #5c5c5c; --line: #d9d9d9; --page: #ffffff; --panel: #f5f5f5; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececec; --soft: #a6a6a6; --line: #3a3a3a; --page: #141414; --panel: #1e1e1e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: 2.2rem; line-height: 1.15; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 44px 0 10px; }
+  p { margin: 0 0 14px; }
+  .lead { color: var(--soft); font-size: 1.1rem; margin-bottom: 28px; }
+  figure { margin: 0 0 8px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  figcaption { color: var(--soft); font-size: 0.9rem; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--soft); font-weight: 600; }
+  td.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font: 0.9rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
+  code { font: 0.9em ui-monospace, Menlo, Consolas, monospace; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; }
+  .frames figure { margin: 0; }
+  .models { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; }
+  .models figure { margin: 0; }
+  .models figcaption a { margin-right: 10px; }
+  @media (max-width: 520px) { .frames, .models { grid-template-columns: minmax(0, 1fr); } }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Two-storey container home</h1>
+  <p class="lead">A finished two-storey home from four ISO 20 ft shipping containers, written as parametric Python CAD code: two boxes side by side, two more stacked on them corner casting on corner casting.</p>
+
+  <figure>
+    <img src="images/iso.png" alt="The home from the south-west: four red containers stacked two by two under a grey monopitch roof, with an external steel stair up to the upper door.">
+    <figcaption>The finished home in CADbuildr Prototype.</figcaption>
+  </figure>
+
+  <h2>What's in it</h2>
+  <ul>
+    <li><strong>Boxes:</strong> four ISO 668 1CC containers at their real sizes, with corner castings and corrugated walls.</li>
+    <li><strong>Foundation:</strong> concrete piers on spread footings under every ground casting.</li>
+    <li><strong>Openings:</strong> windows and an entrance door in steel-framed openings; framed passages join the two boxes on each level. No wall loses more than half its length.</li>
+    <li><strong>Fit-out:</strong> insulation and lining, a kitchen run, a bathroom, beds, sofas and tables at their catalogue sizes.</li>
+    <li><strong>Stair:</strong> an external steel stair with grating treads, sized to IRC risers, goings and guards.</li>
+    <li><strong>Roof:</strong> a 5° monopitch in trapezoidal sheet with flashings, a gutter and downpipes.</li>
+    <li><strong>Checks:</strong> <code>main.py</code> checks the build against ISO 668, IBC 3115 and IRC R311/R312 every time it runs; the results back the project's requirements.</li>
+  </ul>
+  <figure>
+    <img src="images/inside.png" alt="Top view of the ground floor with the roof off: kitchen run, sofa and table in the south box; bathroom and bed in the north box." loading="lazy">
+    <figcaption>The ground floor with the roof off (inside.py).</figcaption>
+  </figure>
+
+  <h2>Models</h2>
+  <p>Each view below is built from the code at the published commit by <code>cadbuildr artifact build</code>, meshed with the IronStream kernel. Download the GLB to open it in another tool (STEP files return once cadbuildr/monorepo#2272 is fixed).</p>
+  <div class="models" id="models"><p>Loading the built models…</p></div>
+  <p id="models-meta" style="color:var(--soft);font-size:0.9rem"></p>
+
+  <h2>Open it</h2>
+  <p>See it on the CADbuildr Hub, with its 3D views, requirements and bill of materials: <a href="https://hub.cadbuildr.com/projects/cadbuildr/container-home">hub.cadbuildr.com/projects/cadbuildr/container-home</a>.</p>
+  <p>To change it, clone the repository, open the folder in <a href="https://cadbuildr.com/downloads">CADbuildr Prototype</a> and press Play on <code>main.py</code>.</p>
+<pre>git clone https://github.com/cadbuildr/container-home</pre>
+
+  <footer>
+    MIT licence. Source: <a href="https://github.com/cadbuildr/container-home">github.com/cadbuildr/container-home</a>. This page is the project's own site: <code>site/</code> plus the models, built by <code>.github/workflows/site.yml</code>.
+  </footer>
+</main>
+<script>
+  // The models list comes from cadbuildr/manifest.json (manifest v1),
+  // written by `cadbuildr artifact build` in .github/workflows/site.yml.
+  (async () => {
+    const box = document.getElementById("models");
+    try {
+      const res = await fetch("cadbuildr/manifest.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      const m = await res.json();
+      box.replaceChildren(...m.entries.map((e) => {
+        const fig = document.createElement("figure");
+        const a = e.artifacts || {};
+        const url = (x) => new URL(x.url, res.url).href;
+        if (a.thumbnail) {
+          const img = document.createElement("img");
+          img.src = url(a.thumbnail); img.alt = e.title + ", built from " + e.source;
+          img.width = a.thumbnail.width || 800; img.height = a.thumbnail.height || 600; img.loading = "lazy";
+          fig.append(img);
+        }
+        const cap = document.createElement("figcaption");
+        const name = document.createElement("strong"); name.textContent = e.title;
+        cap.append(name, document.createElement("br"));
+        for (const [key, label] of [["glb", "GLB"], ["step", "STEP"]]) {
+          if (!a[key]) continue;
+          const link = document.createElement("a"); link.href = url(a[key]); link.textContent = label; link.download = "";
+          cap.append(link);
+        }
+        const src = document.createElement("code"); src.textContent = e.source; cap.append(src);
+        fig.append(cap);
+        return fig;
+      }));
+      const k = m.entries[0] || {};
+      document.getElementById("models-meta").textContent =
+        `Built ${m.builtAt.slice(0, 10)} from commit ${String(m.commit || "").slice(0, 7)}, foundation ${m.foundation}, kernel ${k.kernel} ${k.kernelVersion}.`;
+    } catch (err) {
+      box.innerHTML = "<p>The built models are not available on this copy of the page.</p>";
+    }
+  })();
+</script>
+</body>
+</html>
